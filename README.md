@@ -68,6 +68,15 @@ The project does not automatically invent, scrape, or silently modify opportunit
 
 ## Testing
 
+From the repository root, run the data validator with Node.js:
+
+```bash
+node scripts/validate-data.js
+node scripts/validate-data.js --final
+```
+
+The second command also checks that the dataset contains at least 50 records. Validation reads the dataset and reports errors or warnings. Source verification still requires checking the official sources.
+
 Automated browser verification covers:
 
 - Search and filtering
